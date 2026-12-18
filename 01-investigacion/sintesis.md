@@ -13,3 +13,4 @@ Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o
 3.
 
 ## Ideas que voy a usar en el plan de acción
+[sintesis_preceptoria_bullying (1).docx](https://github.com/user-attachments/files/36564853/sintesis_preceptoria_bullying.1.docx)
